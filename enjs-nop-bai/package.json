@@ -1,0 +1,22 @@
+{
+  "name": "enjs-product-management",
+  "version": "1.0.0",
+  "description": "Hệ thống quản lý sản phẩm - ENJS thực hành",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "keywords": ["express", "mongodb", "ejs"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.1",
+    "mongodb": "^6.10.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
